@@ -1,5 +1,8 @@
 # Remote Grok Build
 
+> **Archived.** This project is retired. Grok Bot no longer needs to drive local Grok Build over the computer link, because remote control is now available in the Cursor / Grok Build app. The repo is kept for reference and is not maintained.
+
+
 <p align="center">
   <img src="assets/grok-build.svg" alt="Grok Build" height="72" />
   &nbsp;&nbsp;
